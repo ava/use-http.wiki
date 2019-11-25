@@ -1,0 +1,1 @@
+[![Package Quality](https://npm.packagequality.com/badge/use-http.png)](https://packagequality.com/#?package=use-http)
